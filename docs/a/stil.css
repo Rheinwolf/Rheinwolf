@@ -101,3 +101,28 @@ nav{display:flex;gap:24px}
 @supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.auftritt>img,.bilder img,.zwei a img,.schau{animation:kipp linear both;animation-timeline:view();animation-range:entry 0% cover 42%}@keyframes kipp{from{transform:perspective(1300px) rotateX(20deg) translateY(50px) scale(.94)}}}}
 @media(max-width:850px) and (orientation:portrait){.halt{align-items:flex-end;min-height:120svh}.halt>div{padding:0 0 calc(10svh + 7vh);max-width:none}.halt.erster>div{padding-top:84px}.halt.erster p{font-size:18px;max-width:34ch}.halt.erster .tipp{margin-top:8px}
 .reise .buehne::after,.kopf.gross .buehne::after{background:linear-gradient(#06121a80,#06121a00 130px),linear-gradient(0deg,#06121ab3,#06121a00 52%)}.kopfwort{padding-bottom:34px}.kopf.gross{min-height:92svh}.kopfwort .lead{font-size:18px}}
+
+/* Blog und Kanaele */
+.ufer{min-height:min(520px,64vh);display:flex;align-items:flex-end;background:#2c4a66 50% 50%/cover;position:relative}
+.ufer::before{content:"";position:absolute;inset:0;background:linear-gradient(#06121a80,#06121a00 120px),linear-gradient(0deg,#06121ab3,#06121a00 60%)}
+.ufer>div{position:relative;width:100%;padding:120px max(16px,calc(50vw - 600px)) 40px;text-shadow:0 1px 3px #06121ad9,0 2px 22px #06121ab3}
+.ufer h1{font-size:clamp(52px,8vw,96px)}.ufer p{font-size:21px;margin-top:10px;max-width:40ch}
+.logbuch,.bojen{list-style:none;margin:0;padding:0;display:grid;gap:36px}
+.logbuch a,.bojen a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:start;text-decoration:none}
+.logbuch h3{font-size:clamp(28px,3.4vw,38px)}.logbuch p{margin-top:6px;font-size:18px}.logbuch a:hover h3,.bojen a:hover h2{text-decoration:underline;text-decoration-thickness:2px}
+/* Datumstafel nach dem Vorbild der weissen Kilometertafeln am Rheinufer */
+.tafel{position:relative;width:92px;padding:8px 0 10px;background:var(--hell);color:#10181b;border:3px solid #10181b;outline:3px solid var(--hell);text-align:center;font:600 19px/1 BC,"Arial Narrow",sans-serif;margin:3px 3px 30px}
+.tafel b{display:block;font-size:50px;line-height:.95;font-weight:700}
+.tafel::before,.tafel::after{content:"";position:absolute;top:calc(100% + 6px);width:6px;height:26px;background:#8fa3a6}.tafel::before{left:18px}.tafel::after{right:18px}
+.neu{background:var(--fluss);padding-top:0}.neu h2{margin-bottom:32px}
+.beitragskopf{background:var(--fluss);padding-bottom:44px}.beitragskopf>*,.beitrag>*,.weiter>*{margin-inline:auto!important;max-width:680px!important;width:100%}
+.beitragskopf h1{margin-top:8px;margin-bottom:0}.beitrag{font-size:19px;line-height:1.65}.beitrag h2{font-size:34px}.beitrag p,.beitrag ul,.beitrag ol{margin-top:18px}.beitrag>:first-child{margin-top:0}
+.beitrag img{border-radius:8px}.beitrag blockquote{margin-top:22px;font:600 26px/1.3 BC,"Arial Narrow",sans-serif}.beitrag pre{overflow:auto;background:#0b2027;color:#e6f2f2;padding:16px;border-radius:8px;font-size:15px}
+.weiter{padding-block:28px;display:grid;gap:4px}.weiter a{min-height:44px;display:flex;align-items:center}
+.bojen{gap:12px}.bojen a{padding:18px 0}.bojen h2{font-size:clamp(32px,4vw,46px)}.bojen p{margin-top:4px;font-size:18px}
+.bojen i{width:44px;height:64px;background:linear-gradient(90deg,#ff8468,var(--boje) 40%,#b5371d);clip-path:polygon(42% 0,58% 0,62% 34%,84% 72%,100% 72%,92% 100%,8% 100%,0 72%,16% 72%,38% 34%);transform-origin:50% 90%}
+.bojen li:nth-child(even) i{background:linear-gradient(90deg,#5fcf97,#23965e 40%,#0f5c37)}
+@media(prefers-reduced-motion:no-preference){.bojen i{animation:boje 3.6s ease-in-out infinite alternate}.bojen li:nth-child(even) i{animation-delay:-1.7s}@keyframes boje{from{transform:rotate(-7deg)}to{transform:rotate(7deg) translateY(4px)}}}
+@media(max-width:620px){.logbuch a,.bojen a{gap:18px}.tafel{width:72px}.tafel b{font-size:40px}.tafel::before{left:12px}.tafel::after{right:12px}header.top{gap:0 14px}nav{gap:16px}.top .marke{font-size:23px;gap:7px}.marke svg{width:28px;height:28px}}
+@media(max-width:620px){.ufer{background-position:22% 50%}.ufer::before{background:linear-gradient(#06121ab3,#06121a00 150px),linear-gradient(0deg,#06121acc,#06121a00 70%)}}
+@media(max-width:360px){nav{gap:11px}.top a{font-size:15px}.top .marke{font-size:20px;gap:5px}header.top{gap:0 8px}}
