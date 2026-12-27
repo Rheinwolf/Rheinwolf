@@ -30,7 +30,7 @@ The AI is mostly [Claude](https://claude.com). I say so openly, because I'd rath
 ## 🚢 What I've built so far
 
 ### 🎮 [Steam Idle Automation](https://github.com/Rheinwolf/steam-idle-automation)
-Collects playtime in your own Steam library while you sleep. Up to 30 games at once, and none of them is really running. It also claims free packages, keeps far too many statistics, and can be controlled from your phone.
+Collects playtime in your own Steam library while you sleep. Up to 32 games at once, and none of them is really running. It also claims free packages, keeps far too many statistics, and can be controlled from your phone.
 <br>**Runs on:** Windows, macOS, Linux, with remote apps for Android and iPhone
 
 ### 🪙 [Tokenomics](https://github.com/Rheinwolf/tokenomics)
@@ -98,5 +98,3 @@ Please do. Just be warned that I like ideas, and that the AI still hasn't learne
 - 🌍 **My website:** [rheinwolf.net](https://rheinwolf.net) (in German, and still under construction)
 
 If something here made your day a little easier, leave a ⭐ on the project. It costs nothing, and I will absolutely look at the number.
-
-<sub>No programmers were harmed in the making of these projects. One was never involved.</sub>
