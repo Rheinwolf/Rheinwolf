@@ -30,7 +30,7 @@ The AI is mostly [Claude](https://claude.com). I say so openly, because I'd rath
 ## 🚢 What I've built so far
 
 ### 🎮 [Steam Idle Automation](https://github.com/Rheinwolf/steam-idle-automation)
-Collects playtime in your own Steam library while you sleep. Up to 32 games at once, and none of them is really running. It also claims free packages, keeps far too many statistics, and can be controlled from your phone.
+Collects playtime in your own Steam library while you sleep. Up to 32 games at once, and none of them is really running. It also claims free packages, keeps far too many statistics, and can be controlled from your phone. More than 400 releases so far, which is a lot for somebody who can't code.
 <br>**Runs on:** Windows, macOS, Linux, with remote apps for Android and iPhone
 
 ### 🪙 [Tokenomics](https://github.com/Rheinwolf/tokenomics)
@@ -45,6 +45,10 @@ An unofficial fan-made mod with a memory aid, cheats, custom rules and much shar
 You turn off the TV, and Windows rearranges your monitors as if somebody had moved out. Display Warden remembers your layout and puts it back. Still an early version.
 <br>**Runs on:** Windows
 
+### 💾 [Readaholic](https://github.com/Rheinwolf/readaholic)
+Writes one file once, then reads it over and over until the terabytes add up. It goes past the memory cache, so your drive really has to work for it. Why does this exist? No idea. It came to me at 8 in the morning after a night shift, and I thought it was funny. Whether you can use it, I don't know. But if you've been looking for exactly this all along: congratulations, today is your lucky day.
+<br>**Runs on:** Windows, macOS, Linux and Docker
+
 There's more in the workshop. It comes out when it's ready, or when I run out of patience.
 
 ---
@@ -53,7 +57,7 @@ There's more in the workshop. It comes out when it's ready, or when I run out of
 
 - **Real windows, real buttons.** Many tools of this kind expect you to live in a terminal. I don't, so mine have an interface you can click.
 - **Options. So many options.** If something can be a setting, it probably is one. The defaults are sensible, so you can ignore all of it.
-- **More than one language.** Not everybody wants to read English after work, so my bigger projects are translated.
+- **More than one language.** Not everybody wants to read English after work, so my projects are translated, into anything from 16 to more than 30 languages. This page is in English only. I'm aware of the irony.
 - **Free and out in the open.** The code of these projects is right here, so you can look inside before you trust it. Given who wrote it, that's only fair.
 
 ---
@@ -87,7 +91,7 @@ Because it's fun. An idea in the morning can be a button in the evening, and I s
 <details>
 <summary><b>Can I suggest something?</b></summary>
 
-Please do. Just be warned that I like ideas, and that the AI still hasn't learned to say no.
+Please do. Steam Idle Automation even has [its own place for feedback](https://github.com/Rheinwolf/steam-idle-automation-feedback). Just be warned that I like ideas, and that the AI still hasn't learned to say no.
 </details>
 
 ---
