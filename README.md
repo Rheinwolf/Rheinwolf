@@ -46,7 +46,7 @@ You turn off the TV, and Windows rearranges your monitors as if somebody had mov
 <br>**Runs on:** Windows
 
 ### 💾 [Readaholic](https://github.com/Rheinwolf/readaholic)
-Writes one file once, then reads it over and over until the terabytes add up. It goes past the memory cache, so your drive really has to work for it. Nobody asked for this. I did. Brand new.
+Writes one file once, then reads it over and over until the terabytes add up. It goes past the memory cache, so your drive really has to work for it. Why does this exist? No idea. It came to me at 8 in the morning after a night shift, and I thought it was funny. Whether you can use it, I don't know. But if you've been looking for exactly this all along: congratulations, today is your lucky day.
 <br>**Runs on:** Windows, macOS, Linux and Docker
 
 There's more in the workshop. It comes out when it's ready, or when I run out of patience.
